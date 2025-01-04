@@ -11,9 +11,9 @@ import java.io.InputStream;
 
 public class AliOssUtil {
     private static final String ENDPOINT = "oss-cn-beijing.aliyuncs.com";
-    private static final String ACCESS_KEY_ID="";
-    private static final String ACCESS_KEY_SECRET="";
-    private static final String BUCKET_NAME = "";
+    //private static final String ACCESS_KEY_ID="";
+    //private static final String ACCESS_KEY_SECRET="";
+    //private static final String BUCKET_NAME = "";
 
     public static String uploadFile(String objectName, InputStream in) throws Exception {
 
